@@ -11,9 +11,9 @@ Universidade de Brasília (UnB) — Faculdade de Ciências e Tecnologias em Enge
 
 ## Português
 
-Professor e pesquisador da **Universidade de Brasília (UnB)**, lotado na **Faculdade de Ciências e Tecnologias em Engenharia (FCTE)**. Atuo na integração entre ensino, pesquisa, extensão, desenvolvimento tecnológico e inovação, com ênfase em sistemas embarcados, instrumentação eletrônica, processamento digital de sinais, engenharia biomédica, eletrônica digital, Internet das Coisas (IoT) e sistemas inteligentes aplicados.
+Minha atuação acadêmica integra ensino, pesquisa, extensão e inovação tecnológica, com ênfase no desenvolvimento de sistemas eletrônicos que combinam hardware, firmware, processamento de sinais e inteligência artificial.
 
-Os repositórios públicos desta conta reúnem materiais abertos de disciplinas de graduação, projetos de hardware e firmware desenvolvidos em laboratório e iniciativas de pesquisa aplicada e desenvolvimento tecnológico.
+Desenvolvo projetos nas áreas de sistemas embarcados, instrumentação eletrônica, engenharia biomédica e agricultura de precisão, além de metodologias experimentais voltadas à formação de engenheiros.
 
 ### Áreas de Atuação
 
@@ -26,14 +26,14 @@ Os repositórios públicos desta conta reúnem materiais abertos de disciplinas 
 
 #### Desenvolvimento Tecnológico e Pesquisa Aplicada
 - [**ExpertOnDevice-AI**](https://github.com/marcelinoandrade/ExpertOnDevice-AI) — Orquestração *edge AI* de voz e visão em ESP32-S3 e ESP32-P4-EYE (ESP-IDF), com perfis especialistas em cartão SD, auditoria local e configuração via Captive Portal.
-- [**greense**](https://github.com/marcelinoandrade/greense) — Plataforma IoT em desenvolvimento para monitoramento ambiental, óptico e termográfico em cultivos protegidos e hidroponia, integrando placa PCB em KiCad, suporte 3D, nós microcontrolados ESP32 (C6/S3), sensor termográfico MLX90640 e backend em Raspberry Pi.
+- [**GreenSe**](https://github.com/marcelinoandrade/greense) — Plataforma IoT em desenvolvimento para monitoramento ambiental, óptico e termográfico em cultivos protegidos e hidroponia, integrando placa de circuito impresso projetada em KiCad, suporte 3D, nós microcontrolados ESP32 (C6/S3), sensor termográfico MLX90640 e backend em Raspberry Pi.
 
 #### Ensino e Extensão (UnB/FCTE)
-- [**Eletronica-Embarcada**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Metodologia integrada de ensino, experimentação e extensão com transferência progressiva de autonomia ao estudante, reunindo livro didático, simuladores RISC-V, práticas experimentais em ESP32-C3 e projeto integrador.
-- [**Processamento-Digital-de-Sinais-Financeiros**](https://github.com/marcelinoandrade/Processamento-Digital-de-Sinais-Financeiros) — Técnicas quantitativas e processamento digital de séries temporais aplicadas ao mercado de renda variável em Python e MQL5 (MetaTrader 5).
-- [**Pratica-de-Eletronica-Digital-1**](https://github.com/marcelinoandrade/Pratica-de-Eletronica-Digital-1) — Roteiros práticos de circuitos digitais combinacionais e sequenciais, aritmética digital, sistemas MSI, VHDL e experimentação em FPGA (placa AX301 / Quartus II).
-- [**Teoria-de-Circuitos-Eletronicos-1**](https://github.com/marcelinoandrade/Teoria-de-Circuitos-Eletronicos-1) — Fundamentos de circuitos elétricos e eletrônicos em 16 aulas com fontes LaTeX, videoaulas e apoio computacional em Python.
-- [**Miscelanea-de-Processamento-em-Python**](https://github.com/marcelinoandrade/Miscelanea-de-Processamento-em-Python) — Acervo temático de notebooks, notas de aula e materiais de apoio em processamento de sinais, engenharia biomédica e clínica, processamento de imagens, radiomics e extensão.
+- [**Eletrônica Embarcada**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Metodologia integrada de ensino, experimentação e extensão com transferência progressiva de autonomia ao estudante, reunindo livro didático, simuladores RISC-V, práticas experimentais em ESP32-C3 e projeto integrador.
+- [**Processamento Digital de Sinais Financeiros**](https://github.com/marcelinoandrade/Processamento-Digital-de-Sinais-Financeiros) — Técnicas quantitativas e processamento digital de séries temporais aplicadas ao mercado de renda variável em Python e MQL5 (MetaTrader 5).
+- [**Prática de Eletrônica Digital 1**](https://github.com/marcelinoandrade/Pratica-de-Eletronica-Digital-1) — Roteiros práticos de circuitos digitais combinacionais e sequenciais, aritmética digital, sistemas MSI, VHDL e experimentação em FPGA (placa AX301 / Quartus II).
+- [**Teoria de Circuitos Eletrônicos 1**](https://github.com/marcelinoandrade/Teoria-de-Circuitos-Eletronicos-1) — Fundamentos de circuitos elétricos e eletrônicos em 16 aulas com fontes LaTeX, videoaulas e apoio computacional em Python.
+- [**Miscelânea de Processamento em Python**](https://github.com/marcelinoandrade/Miscelanea-de-Processamento-em-Python) — Acervo temático de notebooks, notas de aula e materiais de apoio em processamento de sinais, engenharia biomédica e clínica, processamento de imagens, radiomics e extensão.
 
 ### Contato e Perfis Acadêmicos
 
@@ -50,7 +50,9 @@ Os repositórios públicos desta conta reúnem materiais abertos de disciplinas 
   <a href="#português">↑ Português</a>
 </div>
 
-Professor and Researcher with a PhD in Electrical Engineering at the **University of Brasília (UnB)**, **Faculty of Science and Technology in Engineering (FCTE)**, Brazil. My work integrates undergraduate education, applied research, outreach, and hardware/software engineering across embedded systems, electronic instrumentation, digital signal processing, biomedical engineering, digital electronics, IoT, and edge AI.
+My academic work integrates teaching, research, outreach, and technological innovation, with emphasis on developing electronic systems that combine hardware, firmware, signal processing, and artificial intelligence.
+
+I develop projects in embedded systems, electronic instrumentation, biomedical engineering, and precision agriculture, alongside experimental methodologies aimed at engineering education.
 
 ### Research & Teaching Interests
 
@@ -63,14 +65,14 @@ Professor and Researcher with a PhD in Electrical Engineering at the **Universit
 
 #### Applied Research & Technological Development
 - [**ExpertOnDevice-AI**](https://github.com/marcelinoandrade/ExpertOnDevice-AI) — Voice and vision edge-AI orchestration on ESP32-S3 and ESP32-P4-EYE (ESP-IDF) with Captive Portal provisioning, SD card audit logging, and specialist profiles.
-- [**greense**](https://github.com/marcelinoandrade/greense) — IoT platform under development for environmental, optical, and thermal monitoring in controlled-environment agriculture and hydroponics, combining custom KiCad PCB hardware, a 3D-printed mount, ESP32 (C6/S3) microcontroller nodes, an MLX90640 thermal imaging sensor, and a Raspberry Pi backend.
+- [**GreenSe**](https://github.com/marcelinoandrade/greense) — IoT platform under development for environmental, optical, and thermal monitoring in controlled-environment agriculture and hydroponics, combining a printed circuit board designed in KiCad, a 3D-printed mount, ESP32 (C6/S3) microcontroller nodes, an MLX90640 thermal imaging sensor, and a Raspberry Pi backend.
 
 #### Teaching & Outreach (UnB/FCTE)
-- [**Eletronica-Embarcada**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Integrated teaching, experimentation, and outreach methodology with progressive student autonomy, combining a textbook, RISC-V simulators, ESP32-C3 experimental practices, and an IoT capstone project.
-- [**Processamento-Digital-de-Sinais-Financeiros**](https://github.com/marcelinoandrade/Processamento-Digital-de-Sinais-Financeiros) — Quantitative signal processing for financial time series in Python and MQL5 (MetaTrader 5).
-- [**Pratica-de-Eletronica-Digital-1**](https://github.com/marcelinoandrade/Pratica-de-Eletronica-Digital-1) — Laboratory courseware in combinational and sequential digital logic, MSI circuits, VHDL, and FPGA experimentation (AX301 / Quartus II).
-- [**Teoria-de-Circuitos-Eletronicos-1**](https://github.com/marcelinoandrade/Teoria-de-Circuitos-Eletronicos-1) — Foundational electrical and electronic circuit analysis in 16 lectures with LaTeX sources, recorded classes, and Python support.
-- [**Miscelanea-de-Processamento-em-Python**](https://github.com/marcelinoandrade/Miscelanea-de-Processamento-em-Python) — Thematic collection of Python notebooks and teaching materials covering signal processing, biomedical and clinical engineering, image processing, radiomics, and outreach.
+- [**Embedded Electronics**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Integrated teaching, experimentation, and outreach methodology with progressive student autonomy, combining a textbook, RISC-V simulators, ESP32-C3 experimental practices, and an IoT capstone project.
+- [**Digital Financial Signal Processing**](https://github.com/marcelinoandrade/Processamento-Digital-de-Sinais-Financeiros) — Quantitative signal processing for financial time series in Python and MQL5 (MetaTrader 5).
+- [**Digital Electronics Laboratory 1**](https://github.com/marcelinoandrade/Pratica-de-Eletronica-Digital-1) — Laboratory courseware in combinational and sequential digital logic, MSI circuits, VHDL, and FPGA experimentation (AX301 / Quartus II).
+- [**Electronic Circuit Theory 1**](https://github.com/marcelinoandrade/Teoria-de-Circuitos-Eletronicos-1) — Foundational electrical and electronic circuit analysis in 16 lectures with LaTeX sources, recorded classes, and Python support.
+- [**Python Signal and Image Processing Collection**](https://github.com/marcelinoandrade/Miscelanea-de-Processamento-em-Python) — Thematic collection of Python notebooks and teaching materials covering signal processing, biomedical and clinical engineering, image processing, radiomics, and outreach.
 
 ### Academic Profiles & Contact
 
