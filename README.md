@@ -26,7 +26,7 @@ Desenvolvo projetos nas áreas de sistemas embarcados, instrumentação eletrôn
 
 #### Desenvolvimento Tecnológico e Pesquisa Aplicada
 - [**ExpertOnDevice-AI**](https://github.com/marcelinoandrade/ExpertOnDevice-AI) — Orquestração *edge AI* de voz e visão em ESP32-S3 e ESP32-P4-EYE (ESP-IDF), com perfis especialistas em cartão SD, auditoria local e configuração via Captive Portal.
-- [**GreenSe**](https://github.com/marcelinoandrade/greense) — Plataforma IoT em desenvolvimento para monitoramento ambiental, óptico e termográfico em cultivos protegidos e hidroponia, integrando placa de circuito impresso projetada em KiCad, suporte 3D, nós microcontrolados ESP32 (C6/S3), sensor termográfico MLX90640 e backend em Raspberry Pi.
+- [**greenSe**](https://github.com/marcelinoandrade/greense) — Plataforma IoT em desenvolvimento para monitoramento ambiental, óptico e termográfico em cultivos protegidos e hidroponia, integrando placa de circuito impresso projetada em KiCad, suporte 3D, nós microcontrolados ESP32 (C6/S3), sensor termográfico MLX90640 e backend em Raspberry Pi.
 
 #### Ensino e Extensão (UnB/FCTE)
 - [**Eletrônica Embarcada**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Metodologia integrada de ensino, experimentação e extensão com transferência progressiva de autonomia ao estudante, reunindo livro didático, simuladores RISC-V, práticas experimentais em ESP32-C3 e projeto integrador.
@@ -65,7 +65,7 @@ I develop projects in embedded systems, electronic instrumentation, biomedical e
 
 #### Applied Research & Technological Development
 - [**ExpertOnDevice-AI**](https://github.com/marcelinoandrade/ExpertOnDevice-AI) — Voice and vision edge-AI orchestration on ESP32-S3 and ESP32-P4-EYE (ESP-IDF) with Captive Portal provisioning, SD card audit logging, and specialist profiles.
-- [**GreenSe**](https://github.com/marcelinoandrade/greense) — IoT platform under development for environmental, optical, and thermal monitoring in controlled-environment agriculture and hydroponics, combining a printed circuit board designed in KiCad, a 3D-printed mount, ESP32 (C6/S3) microcontroller nodes, an MLX90640 thermal imaging sensor, and a Raspberry Pi backend.
+- [**greenSe**](https://github.com/marcelinoandrade/greense) — IoT platform under development for environmental, optical, and thermal monitoring in controlled-environment agriculture and hydroponics, combining a printed circuit board designed in KiCad, a 3D-printed mount, ESP32 (C6/S3) microcontroller nodes, an MLX90640 thermal imaging sensor, and a Raspberry Pi backend.
 
 #### Teaching & Outreach (UnB/FCTE)
 - [**Embedded Electronics**](https://github.com/marcelinoandrade/Eletronica-Embarcada) — Integrated teaching, experimentation, and outreach methodology with progressive student autonomy, combining a textbook, RISC-V simulators, ESP32-C3 experimental practices, and an IoT capstone project.
